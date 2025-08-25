@@ -16,13 +16,14 @@ Use ping -n 1 to reduce clutter
 
 
 ### this is the WAN
-<img width="1806" height="930" alt="image" src="https://github.com/user-attachments/assets/65fb3a84-4a73-45ae-9da3-9c03f8253a56" />
+<img width="928" height="895" alt="image" src="https://github.com/user-attachments/assets/6ccfaade-ad88-499c-87a9-ee440d17b2d6" />
 make sure these settings match 
 
 ### this is the LAN
-<img width="830" height="367" alt="image" src="https://github.com/user-attachments/assets/590e9f9d-69db-45e3-8394-e0f8cdbe46bd" />
+<img width="924" height="824" alt="image" src="https://github.com/user-attachments/assets/c6ac2712-e342-4a94-9e85-9ea959536827" />
 
 For network device make sure to choose option with your name
+
 ## Step 2 Boot console
 After configure boot from console
 
