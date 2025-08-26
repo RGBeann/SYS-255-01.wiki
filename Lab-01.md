@@ -33,3 +33,15 @@ choose option one on boot to show MAC(circled)
 If they dont appear theyve been cabled incorrectly and it needs to bee fixed before continuing.
 
 
+
+
+Do not configure VLANs now
+The WAN interface name should be changed 
+The LAN interface name should be changed 
+If prompted for an optional interface, just select <ENTER>
+If successful, your interfaces should look like this:
+<img width="436" height="109" alt="image" src="https://github.com/user-attachments/assets/07f7a7c2-9ec2-45f2-ae54-f374f08015a8" />
+
+When prompted to proceed, do so.
+
+
