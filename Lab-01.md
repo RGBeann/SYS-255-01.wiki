@@ -30,5 +30,6 @@ After configure boot from console
 <img width="1271" height="307" alt="image" src="https://github.com/user-attachments/assets/8f058315-701c-49fb-bf4e-f23d938d161b" />
 choose option one on boot to show MAC(circled)
 
+If they dont appear theyve been cabled incorrectly and it needs to bee fixed before continuing.
 
 
