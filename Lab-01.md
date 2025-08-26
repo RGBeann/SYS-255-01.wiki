@@ -84,5 +84,29 @@ see photo:
 * Then type: wks01-yourfirstname
 * Check “firstname” to your real first name.
 
+check that it was completed 
+<img width="711" height="378" alt="image" src="https://github.com/user-attachments/assets/cef70fbe-5cb3-426c-b5fc-6cdf2a8ec76a" />
 
 
+ensure that the network settings match the following 
+<img width="361" height="412" alt="image" src="https://github.com/user-attachments/assets/a767331f-d8a2-41d0-b0ba-ae5c384e453a" />
+
+
+to reach this window 
+
+1. Press Windows key + I to open Settings.
+
+2. Go to Network & Internet → Select Status (or Wi-Fi/Ethernet depending on your connection).
+
+3. Click Change adapter options (it opens the same Network Connections window as above).
+
+4. Right-click your network adapter → Properties.
+
+5. Highlight Internet Protocol Version 4 (TCP/IPv4) and click Properties.
+
+### fw01 gui configuration
+
+1. enter the ip 10.0.5.2 into a browser to access the gui for the firewall 
+
+2. then use the same sign iun for the PFsense console(cyber login)
+3. 
