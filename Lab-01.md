@@ -38,10 +38,51 @@ If they dont appear theyve been cabled incorrectly and it needs to bee fixed bef
 Do not configure VLANs now
 The WAN interface name should be changed 
 The LAN interface name should be changed 
-If prompted for an optional interface, just select <ENTER>
+If prompted for an optional interface, just select ENTER
 If successful, your interfaces should look like this:
 <img width="436" height="109" alt="image" src="https://github.com/user-attachments/assets/07f7a7c2-9ec2-45f2-ae54-f374f08015a8" />
+select y to procede
+## step two: Set interface IP
 
-When prompted to proceed, do so.
+*  Select 2 to Set interface IP Address
+   * Select 1 to pick the WAN interface
+   * Do not use DHCP for the WAN IPv4 address
+   * Enter your Assigned WAN IP 10.0.17.109/24
+   * For the WAN, your upstream gateway is 10.0.17.2
+   * Use the gateway as your IPv4 name server as well
+   * We will not be using IPv6, respond no when asked about DHCP.
+   * Press ENTER to bypass IPv6 configuration
+   * Do not enable DHCP server on WAN
+   * When asked about HTTP for the GUI, respond no (we want to use secure https)
+
+
+* Select 2 again to configure the other Interface's IP Address
+  * Select 2 to pick the LAN interface
+  * We are not using DHCP
+  * Your LAN IP Address is 10.0.5.2/24
+  * You do not have an upstream LAN gateway (you are the gateway for the LAN).  Press ENTER
+  * No DHCPv6
+  * Press ENTER to bypass IPv6 configuration
+  * Do not enable a LAN DHCP Server
+  * Do not revert to HTTP
+
+### Windows Client - wks01
+
+To set LAN open hardware select net0 and select the matching LAN as fw01
+see photo:
+<img width="1269" height="628" alt="image" src="https://github.com/user-attachments/assets/d9d0bff0-c3cb-4874-936b-9bd06ee0476b" />
+
+* start wks01 
+* reset password from default Champuser credentials
+
+
+* Open File Explorer
+* Right-click on “This PC”
+* Click “Properties”
+* Click on “Change Settings” (mid right side)
+* Click “Change” next to “To rename this computer…”
+* Then type: wks01-yourfirstname
+* Check “firstname” to your real first name.
+
 
 
