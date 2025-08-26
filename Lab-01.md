@@ -108,5 +108,25 @@ to reach this window
 
 1. enter the ip 10.0.5.2 into a browser to access the gui for the firewall 
 
-2. then use the same sign iun for the PFsense console(cyber login)
-3. 
+2. then use the same sign iun for the PFsense console the defualt password and login are in the default login doc on canvas(user: admin pwd: pfsense)
+
+Once in Pfsense complete the following
+
+Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+
+* System Wizard: General Information
+  * Hostname: fw1-yourfirstname
+  * Domain: yourfirstname.local
+  * Primary DNS: 8.8.8.8
+* System Wizard:  Configure WAN Interface
+  * RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+ * System / User Manager:  Set Root Password
+   * Up to you. If you set it, then you need to remember it!
+
+### first deliverable
+
+Deliverable 1:  Screenshot showing a successful ping from fw01 to champlain.edu:  Select 8 to get a shell, and then execute the ping shown below.  Type exit to leave the command shell.
+
+
+
+ 
