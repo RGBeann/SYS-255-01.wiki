@@ -127,6 +127,44 @@ Skip over the wizard and leave the setting checked to override the DNS server on
 
 Deliverable 1:  Screenshot showing a successful ping from fw01 to champlain.edu:  Select 8 to get a shell, and then execute the ping shown below.  Type exit to leave the command shell.
 
+Deliverable should look like this:
+<img width="1000" height="558" alt="image" src="https://github.com/user-attachments/assets/adec0e70-e04c-48be-8a8d-9e8dfe81d1e3" />
+
+if the workstation and firewall crash and will not load run poxmox through an incognito tab in viewportal and it should work 
+
+see below for error:
+<img width="1623" height="629" alt="image" src="https://github.com/user-attachments/assets/73585690-ce64-4275-a4f4-5261acf4bf80" />
+
+
+### Second Deliverable
+
+On wks01, figure out how to invoke powershell and provide a screenshot similar to the one below showing the output of the following commands:  whoami, hostname, ping -n 1 google.com and ipconfig
+
+should look something like the following:
+<img width="624" height="513" alt="image" src="https://github.com/user-attachments/assets/c33b6000-099b-48f6-9e3d-ca11865e5bfb" />
+
+
+### Third deliverable
+
+accessing the internet through the workstation VM
+access champlain.edu using the chrome browser in the workstation
+
+see bellow for deliverable submission
+<img width="1112" height="304" alt="image" src="https://github.com/user-attachments/assets/1fc399fe-326e-45ad-aac8-fb0291b78bca" />
+
+
+### Fourth Deliverable
+
+tracing the hops from the workstation to champlain.edu
+1. open powershell
+2. enter tracert champlain.edu
+should look something like bellow
+
+<img width="628" height="246" alt="image" src="https://github.com/user-attachments/assets/fbb27e4d-cd15-4881-a933-82f4a661fa81" />
+
+
+
+
 
 
  
