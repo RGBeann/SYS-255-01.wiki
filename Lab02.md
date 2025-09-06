@@ -41,6 +41,56 @@ There will be a DNS error at the top of your screen because it's not a high-leve
 
 After the reboot, we will log in with your Domain admin account as opposed to the local admin account.
 
+## DNS
+
+Your DNS server now points to 127.0.0.1, and DNS queries not handled locally are forwarded to fw01, which will in turn forward them to its DNS Server.
+
+<img width="467" height="311" alt="image" src="https://github.com/user-attachments/assets/b5ec5287-7986-47a8-856f-8d5d8bfb80df" />
+
+## Adding a DNS Record
+
+We will create a DNS record on our server so that anyone using ad01 as a DNS server can resolve the domain name fw01.yourname.local to 10.0.5.2. 
+
+<img width="453" height="245" alt="image" src="https://github.com/user-attachments/assets/fd2ca4a8-ef44-449d-a4b4-d7eeac7275ec" />
+
+## DNS Manager 
+
+Server manager -> DNS on the left -> right click on name -> DNS manager half way down
+
+<img width="451" height="146" alt="image" src="https://github.com/user-attachments/assets/b9066232-3806-46df-9371-d156f8c2632c" />
+
+## Reverse DNS
+
+reverse lookup zone -> new zone 
+
+Enter net ID 10.0.5
+<img width="308" height="246" alt="image" src="https://github.com/user-attachments/assets/7c1bccc2-5748-4893-b73e-a686a2e04168" />
+
+Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying the check to the update PTR record check box, and re-applying fw01's properties.
+
+<img width="298" height="342" alt="image" src="https://github.com/user-attachments/assets/751bf01f-5a48-4ea6-9699-eb81dddf615e" />
+
+you can now see the new zone as show bellow:
+<img width="474" height="248" alt="image" src="https://github.com/user-attachments/assets/833bdc14-cb4c-4ef9-822e-46b1b2c7b946" />
+
+
+## Forward lookup zone 
+
+name.local -> right click select new Host(A or AAAA)
+
+then fill in as seen bellow:
+
+<img width="292" height="329" alt="image" src="https://github.com/user-attachments/assets/b87840f6-7188-4505-9fd1-2c253b4a6547" />
+
+Add a reference to fw01, go ahead and check "Create associated (PTR) record"
+
+
+## Create Named Domain Users on ad01
+### adm and non priv
+
+
+
+
 
  
 
