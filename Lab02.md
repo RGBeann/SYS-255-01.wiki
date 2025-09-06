@@ -88,8 +88,57 @@ Add a reference to fw01, go ahead and check "Create associated (PTR) record"
 ## Create Named Domain Users on ad01
 ### adm and non priv
 
+We will create a named domain administrator account, as well as a named non-privileged user account.
+
+1. Server Manager -> AD DS -> right click select Active Directory Users and Computers (as seen bellow)
+
+<img width="473" height="194" alt="image" src="https://github.com/user-attachments/assets/309a9341-57f9-4fcd-bf4b-fbc847a348d3" />
+
+2. users -> new -> user
+
+3. Name this user first.lastname-adm
+
+<img width="350" height="286" alt="image" src="https://github.com/user-attachments/assets/1c6b5f97-0e65-4b96-8eb8-d21950225aa8" />
 
 
+4. Uncheck the user must change password on login
+
+5. under users -> right click -> add to group see below for details to add
+
+<img width="335" height="197" alt="image" src="https://github.com/user-attachments/assets/0b57536a-1f24-4841-b87b-5aa1e42ef340" />
+
+6. Repeat the first four steps, but name it first.lastname, and dont make it a domain admin account, it will be a normal user.
+
+
+## Preparing wks01 to Join the yourename.local
+
+Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier. (below for instructions)
+
+<img width="407" height="416" alt="image" src="https://github.com/user-attachments/assets/ee1b46a4-c206-4bc7-ba4a-e282930a98bf" />
+
+located in the ethernet section in control panel or accessed through the network section of your settings
+
+Now that you are using your new DNS server, we can attempt to ping by hostname.  The following screen shows that you should be able to do a reverse lookup to fw01's PTR record using nslookup.  You can also ping by a fully qualified hostname.  You cannot ping by the unqualified "fw01" hostname because we are not a domain-joined system yet, nor do we have a DNS suffix configured for yourname.local on wks01.
+
+<img width="432" height="395" alt="image" src="https://github.com/user-attachments/assets/a31bb6d7-60c9-41c6-976b-0a6a62f4273d" />
+
+to ping the domain itself:
+
+<img width="311" height="173" alt="image" src="https://github.com/user-attachments/assets/eb12ea25-c2c0-4ce3-9ad8-e81c88033d6b" />
+
+## Joining WKS01 to your new domain 
+
+control panel -> system and security -> system -> system properties -> bottom computer name/domain changes 
+
+Enter the DOMAIN adm sign-on that you made earlier
+
+
+<img width="476" height="462" alt="image" src="https://github.com/user-attachments/assets/1bc23124-6cef-4985-a40f-4f815dbb36af" />
+
+
+When done correctly, you should see this:
+
+<img width="187" height="115" alt="image" src="https://github.com/user-attachments/assets/fc282dd6-3bc1-4d05-989a-3cb6c2505d68" />
 
 
  
