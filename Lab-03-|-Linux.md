@@ -17,5 +17,7 @@
 - then add to adm group wheel: sudo usermod -aG wheel YourFirstName
 
 
+If youve networked this correctly it should be able to see the other devices(firewall, Active Directory) on your LAN.
+
 
 
