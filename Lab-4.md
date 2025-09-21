@@ -28,3 +28,25 @@ Use the following line of code for installation: curl.exe -L "https://the.earth.
 - run sudo dnf install -y dhcp-server
 
 
+## configuring DHCP servers
+
+1. Copy the directory and then open a vi in it(shown below)
+
+<img width="314" height="21" alt="image" src="https://github.com/user-attachments/assets/c7ea6c03-7ef7-4a73-b598-a5d7cb757a63" />
+
+
+2. enter the following exactly only changing the domain name to personal 
+
+<img width="308" height="191" alt="image" src="https://github.com/user-attachments/assets/5297b119-d8f1-4607-91e8-b566ff4c1e49" />
+
+3. use cat of the file path used for the cd and vi to check when done should look something like below:
+
+<img width="470" height="120" alt="image" src="https://github.com/user-attachments/assets/587cffbf-0418-4bb9-99e3-1750b03f60ed" />
+
+## Configuring the Firewall to allow incoming DHCP requests
+
+1. use systemctl enable dhcpd to turn on the dhcp however as my last four hours have discovered it will not work until you allow it through the firewall
+
+2. 
+
+
