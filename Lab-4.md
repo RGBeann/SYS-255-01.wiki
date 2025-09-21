@@ -39,7 +39,7 @@ Use the following line of code for installation: curl.exe -L "https://the.earth.
 
 <img width="308" height="191" alt="image" src="https://github.com/user-attachments/assets/5297b119-d8f1-4607-91e8-b566ff4c1e49" />
 
-3. use cat of the file path used for the cd and vi to check when done should look something like below:
+3. Use cat of the file path used for the cd and vi to check when done should look something like below:
 
 <img width="470" height="120" alt="image" src="https://github.com/user-attachments/assets/587cffbf-0418-4bb9-99e3-1750b03f60ed" />
 
@@ -51,6 +51,13 @@ Use the following line of code for installation: curl.exe -L "https://the.earth.
 
 3. The commands in the photo below will show the commands needed to edit the firewall
 
+
+<img width="631" height="224" alt="image" src="https://github.com/user-attachments/assets/4c5ffcdd-76eb-4e6b-87d8-bd461e4e1eeb" />
+
+
+4. now exit back to normal user using exit to leave root user
+
+## Windows 10 DHCP Client
 
 
 
