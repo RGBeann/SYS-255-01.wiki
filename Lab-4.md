@@ -45,8 +45,12 @@ Use the following line of code for installation: curl.exe -L "https://the.earth.
 
 ## Configuring the Firewall to allow incoming DHCP requests
 
-1. use systemctl enable dhcpd to turn on the dhcp however as my last four hours have discovered it will not work until you allow it through the firewall
+1. Use systemctl enable dhcpd to turn on the DHCP. However, as my last four hours, it will not work until you allow it through the firewall
 
-2. 
+2. Make sure to use the permanent syntax so the changes are saved 
+
+3. The commands in the photo below will show the commands needed to edit the firewall
+
+
 
 
