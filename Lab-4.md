@@ -59,5 +59,32 @@ Use the following line of code for installation: curl.exe -L "https://the.earth.
 
 ## Windows 10 DHCP Client
 
-1. 
+1. go to ethernet -> properties -> IPv4 properties -> set to automatic through dhcp
+
+<img width="631" height="480" alt="image" src="https://github.com/user-attachments/assets/b3f74f09-9b9e-4466-9232-bcbbd47acfc8" />
+
+2. then run ipconfig /all in PowerShell you should see the DHCP server 10.0.5.3 if everything was done right
+
+<img width="605" height="486" alt="image" src="https://github.com/user-attachments/assets/2593d207-7956-404b-b4bf-54fb347242cd" />
+
+
+In order to see the DHCP requests from wks01 run: sudo cat /var/log/messages | grep -i wks01-bran
+
+<img width="706" height="64" alt="image" src="https://github.com/user-attachments/assets/636900e2-2eee-481e-9706-ea471c5f386e" />
+
+## changing lease times
+
+1. in order to change the lease times on the dhcp open the vi: vi /etc/dhcp/dhcpd.conf 
+
+2. under the configuration of the dhcp add a default-lease-time and max-lease-time with the amounts in minutes 
+
+<img width="724" height="517" alt="image" src="https://github.com/user-attachments/assets/5e186e3c-3e7f-407a-ae93-55a01919ca18" />
+
+3. save and quit: wq
+
+## More research on DHCp and Wireshark
+
+1. DORA 
+<img width="139" height="52" alt="image" src="https://github.com/user-attachments/assets/423245c1-cfa1-4bcc-a775-f57353197e06" />
+
 
