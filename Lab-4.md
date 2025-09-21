@@ -87,4 +87,30 @@ In order to see the DHCP requests from wks01 run: sudo cat /var/log/messages | g
 1. DORA 
 <img width="139" height="52" alt="image" src="https://github.com/user-attachments/assets/423245c1-cfa1-4bcc-a775-f57353197e06" />
 
+DHCP is a way for users to be dynamically assigned ip addresses automatically so that an admin doesnt have to statically assign all the IPs on a network for every user. DORA packets are the exchange between the computer and the DHCP server requesting an IP.
+
+- Discover: This is the first packet in the DORA process which is the workstation attempting to locate the DHCP server.
+
+- Offer: This packet is an ip address offer sent from the DHCP server to the workstation which requires the workstation to accept it. 
+
+- Request: The request packet is the workstation sending its acceptance back to the DHCP server and claiming the offered IP.
+
+- ACK: This packet is the DHCP server acknowledging the acceptence and allowing the workstation to update with the newly assigned IP. It contains information such as the lease time and DNS.
+
+The process is important for both the DHCP server and the workstation to correctly update their logs. Another important note is that the DHCP assigns IPs based on first come first serve. 
+
+2. DHCP and DNS Relations 
+
+The DHCP servers dynamically assign IP addresses to devices on a network and DNS servers translate the domain names into computer readable IPs. When a DHCP server assigns an IP it will send the network device that its been assigned to with the DNS information which will allow the device to connect to the LAN. In our case the DNS server is 10.0.5.5. The screen shot bellow shows the ACK packet which is where the DHCP server sends the DNS to the device that it has assigned an IP to. 
+
+<img width="356" height="345" alt="image" src="https://github.com/user-attachments/assets/12fb5489-ba5c-4340-aa08-94129ed963e3" />
+
+
+3. DHCP options and BOOTP
+
+BOOTP was the older version of manually assigning IPs before DHCP. Using DHCP the user can request more information than BOOTP such as the DNS information. The most common options provided by DHCP is DNS, subnet mask, lease times, and hostnames.  
+
+In the screenshot below you can se the information that the workstation is requesting from the DHCP server located in the request packet. 
+
+<img width="361" height="246" alt="image" src="https://github.com/user-attachments/assets/e239d8ce-c9eb-4bff-a6c8-5d6e0f17ff38" />
 
