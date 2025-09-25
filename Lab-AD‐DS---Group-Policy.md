@@ -174,4 +174,11 @@ To enable the policies on the wks01 open an elevated command prompt on the works
 
 To see that they've been applied enter: gpresult /scope computer /r
 
-<img width="1265" height="1048" alt="image" src="https://github.com/user-attachments/assets/2478e96a-91b8-4832-a276-0f1594405f16" />
+<img width="1271" height="1070" alt="image" src="https://github.com/user-attachments/assets/5a6139a6-4d5e-4979-8aff-77d06f7e1dd6" />
+
+if the cirlced section doesnt appear check to make sure that you actually added your computer to the group ive heard that thats a common problem. 
+
+once its applied successfully log out and you should no longer see previous signins
+
+<img width="1524" height="1193" alt="image" src="https://github.com/user-attachments/assets/0a16a725-94a6-40c7-b464-eb3c8b5f4d77" />
+
