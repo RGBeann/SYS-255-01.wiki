@@ -182,3 +182,9 @@ once its applied successfully log out and you should no longer see previous sign
 
 <img width="1524" height="1193" alt="image" src="https://github.com/user-attachments/assets/0a16a725-94a6-40c7-b464-eb3c8b5f4d77" />
 
+
+## Planning for The Midterm 
+
+### Hostnames and IPs
+1. Workstation
+- Hostname: 
