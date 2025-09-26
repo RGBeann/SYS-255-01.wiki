@@ -187,4 +187,33 @@ once its applied successfully log out and you should no longer see previous sign
 
 ### Hostnames and IPs
 1. Workstation
-- Hostname: 
+- Hostname: wks01-Bran
+- IP: 10.0.5.101
+2. DHCP
+for IP use: hostname -I
+for hostname use hostname -f
+- Hostname: dhcp01-bran.bran.local
+- IP: 10.0.5.3
+3. AD
+- Hostname: 10.0.5.5
+- IP: ad01-bran
+4. Firewall
+LAN: 10.0.17.109/24
+WAN: 10.0.5.2/24
+- Hostname: fw1-bran
+- IP: 
+
+### Usefull configurations 
+1. static  IP config on WKS01 
+<img width="269" height="305" alt="image" src="https://github.com/user-attachments/assets/86d18806-e5a0-41b8-9550-6ba2d9099cff" />
+
+2. network config on dhcp
+ https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view?usp=sharing
+
+3. 
+
+
+
+### Useful commands
+1. Install putty: curl.exe -L "https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.83-installer.msi" -o C:\Tools\putty-installer.msi
+2. 
