@@ -101,7 +101,17 @@ Bob was denied access to the dir.
 
 ## Group Policy to Map the S:\ drive to the \\FS01\Sales share for all users in the the Sales-Users group
 
+1. Go to the editor for the share we made with fs01 and edit the permissions to be like the following photos 
+- For errors regarding inherited permissions, see the bottom left of the perms page on AD to remove inherited perms.
 
+<img width="550" height="374" alt="image" src="https://github.com/user-attachments/assets/e1551ef5-853a-4934-829e-2859b4e6e294" />
 
+<img width="553" height="374" alt="image" src="https://github.com/user-attachments/assets/36b52e08-096d-4da5-ad3f-18e76d8336cd" />
 
+2. for the first deliverable sign into Alice and run the two following commands in order:
+- gpupdate /force
+- gpresult /r /scope:user
 
+3. for the second press windows + r and enter: \\FS01-FIRSTNAME\Sales
+
+then open the txt file and screenshot
