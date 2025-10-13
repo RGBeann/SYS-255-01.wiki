@@ -89,6 +89,18 @@ continue with the rest as stock and create the file share
 
 ## testing file share permissions 
 
+from your wks log in as alice and run the following 
+
+<img width="360" height="126" alt="image" src="https://github.com/user-attachments/assets/42266d35-05a2-4e23-a337-598e60493429" />
+
+now switch to bob and try to access it
+
+<img width="291" height="199" alt="image" src="https://github.com/user-attachments/assets/16790569-1279-40c0-a056-6e3028397ab1" />
+
+Bob was denied access to the dir.
+
+## Group Policy to Map the S:\ drive to the \\FS01\Sales share for all users in the the Sales-Users group
+
 
 
 
