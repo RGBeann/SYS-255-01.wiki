@@ -29,5 +29,67 @@ Now, when you log in next, hit ESC twice till you see an option for Other user, 
 
 ## Use RSAT to manage fs01 and ad02
 
+This section starts on the AD
+
+first, we go to manager -> manage -> add roles and features 
+,Then on the features page, we select the following:
+
+<img width="326" height="286" alt="image" src="https://github.com/user-attachments/assets/50cf05dc-fa10-4c2a-adc3-108c33099c92" />
+
+## adding fs01 to all servers 
+
+- Right-click all servers and add servers
+
+Type fs as the name and select fs01
+
+<img width="328" height="251" alt="image" src="https://github.com/user-attachments/assets/421d9f10-1dd5-489b-8db3-f45c350a90ba" />
+
+ Go to all servers, you should now see your AD and your FS 
+
+<img width="610" height="223" alt="image" src="https://github.com/user-attachments/assets/289f75d1-e0a6-44ad-956d-c65b93ea6e15" />
+
+Go to the AD users and computers tab under tools, and create a group named Sales-Users and add Alice to the new group.
+
+## Use RSAT to add to FS01 and create a Sales Users share
+
+- go to the FS add roles and features and under the features add the following 
+
+<img width="368" height="364" alt="image" src="https://github.com/user-attachments/assets/fdd0a2a5-3baa-434b-811e-df857f360b9a" />
+
+- switch back to the fs and run: netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
+
+- you should see the following if its successful 
+
+<img width="476" height="108" alt="image" src="https://github.com/user-attachments/assets/11d798d2-21a2-4ced-82db-da781dd4fe8e" />
+
+- Now from the file sharing tab on in the server manager on the AD right click fs and select the top option as seen:
+
+<img width="394" height="323" alt="image" src="https://github.com/user-attachments/assets/ebce6214-e5b8-4d8f-a257-13682fde4c00" />
+
+<img width="400" height="122" alt="image" src="https://github.com/user-attachments/assets/58f3853a-808d-4e98-9d51-634584dcef6f" />
+
+## Create a file share on fs01 using server manager 
+
+Go to the shares tab on the file sharing section of the server manager. Right-click on where it says ad01 and add a new one.
+
+<img width="608" height="216" alt="image" src="https://github.com/user-attachments/assets/726d7ec5-17b6-4913-9eaa-205ee080234e" />
+
+Do the following:
+- SMB quick, click next
+- select fs01 and leave select by volume selected, click next
+- share name sales and take note of the local and remote paths and enter a description if you want 
+
+<img width="365" height="269" alt="image" src="https://github.com/user-attachments/assets/731ec1d9-ac07-4d38-b663-2e73bf0ef1a0" />
+
+- click on advanced permissions on the permissions tab, remove the existing group and add the Sales-Users group you made and give them Full Access. 
+
+<img width="361" height="254" alt="image" src="https://github.com/user-attachments/assets/726e056b-5211-4248-a42a-5028eca1f3d8" />
+
+continue with the rest as stock and create the file share 
+
+## testing file share permissions 
+
+
+
 
 
